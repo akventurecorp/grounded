@@ -1,0 +1,24 @@
+# Grounded 2027
+
+A collective new year's resolution for living alongside another intelligence.
+
+**Live site:** https://akventurecorp.github.io/grounded-2027/
+
+> As we step into the unknown, the most important thing we can do is stay in touch with reality, and each other. Here's to a grounded (and normal) 2027!
+
+A single-page, static site inspired by the [Oxford Futurists](https://oxfordfuturists.org/) practice, a philosophical inquiry into collective creativity between a human artist and a machine intelligence.
+
+## What's inside
+
+- **Hero**: a generative canvas of two intelligences, human (warm, organic) and machine (cool, lattice), intertwining.
+- **Manifesto**: revealed word by word as you scroll.
+- **Two intelligences**: human and machine co-creation.
+- **Stay grounded**: five resolutions for 2027.
+- **The constellation**: add your own pledge as a light in the sky (stored only in your browser).
+- **A toast at dawn**.
+
+## Tech
+
+One `index.html` with inline CSS and JavaScript, no build step. Fonts come from Fontsource via jsDelivr. The page is responsive and accessible, and it respects `prefers-reduced-motion`.
+
+To run it locally, open `index.html` in a browser.

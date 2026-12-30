@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Grounded 2027 — A new year's resolution for living alongside AI</title>
-<meta name="description" content="Grounded 2027 is a collective new year's resolution: 2027 is the year we learn to share the planet with another high-functioning intelligence, so let's stay in touch with reality, and each other.">
+<meta name="description" content="Grounded 2027 is a collective new year's resolution for living alongside AI: stay in touch with reality, and each other, and face 2027 together.">
 <link rel="canonical" href="https://akventurecorp.github.io/grounded2027/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#05060e">
@@ -29,6 +29,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="sitemap" type="application/xml" href="https://akventurecorp.github.io/grounded2027/sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLM summary" href="https://akventurecorp.github.io/grounded2027/llms.txt">
+<link rel="alternate" type="text/plain" title="LLM full text" href="https://akventurecorp.github.io/grounded2027/llms-full.txt">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5/full-italic.css">
@@ -291,8 +292,14 @@ footer .mono{color:rgba(36,16,26,.7)}
 .glass:focus-visible{outline-color:#24101a}
 .spark{position:fixed;width:7px;height:7px;border-radius:50%;pointer-events:none;z-index:60;background:#fff;box-shadow:0 0 10px #ffd89a}
 .cheer-count{margin-top:.9rem;font-size:.9rem;color:rgba(36,16,26,.72);min-height:1.4em}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:clamp(5rem,12vh,8rem);padding-top:1.5rem;border-top:1px solid rgba(36,16,26,.18);font-size:.85rem;color:rgba(36,16,26,.78);text-align:left}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:2.2rem;padding-top:1.5rem;border-top:1px solid rgba(36,16,26,.18);font-size:.85rem;color:rgba(36,16,26,.78);text-align:left}
 .foot a{text-underline-offset:.2em}
+.more{margin-top:clamp(4rem,10vh,6rem);text-align:left}
+.more h2{margin:0 0 1rem;font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(36,16,26,.78)}
+.more ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.6rem}
+.more a{display:block;height:100%;text-decoration:none;padding:.9rem 1rem;border-radius:14px;border:1px solid rgba(36,16,26,.2);background:rgba(255,255,255,.28);color:#24101a;font-family:var(--serif);font-size:1.08rem;line-height:1.25;transition:background .3s,border-color .3s}
+.more a:hover{background:rgba(255,255,255,.5);border-color:rgba(36,16,26,.45)}
+.more a span{display:block;margin-bottom:.3rem;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(36,16,26,.72)}
 
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
@@ -316,7 +323,25 @@ footer .mono{color:rgba(36,16,26,.7)}
    "logo": {
     "@type": "ImageObject",
     "url": "https://akventurecorp.github.io/grounded2027/favicon.svg"
+   },
+   "parentOrganization": {
+    "@id": "https://akventurecorp.github.io/#organization"
    }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://akventurecorp.github.io/#organization",
+   "name": "AK Venture Corporation",
+   "url": "https://akventurecorp.github.io/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://akventurecorp.github.io/logo.png",
+    "width": 512,
+    "height": 512
+   },
+   "sameAs": [
+    "https://github.com/akventurecorp"
+   ]
   },
   {
    "@type": "WebSite",
@@ -326,7 +351,10 @@ footer .mono{color:rgba(36,16,26,.7)}
    "description": "A collective new year's resolution for living alongside another intelligence.",
    "inLanguage": "en-GB",
    "publisher": {
-    "@id": "https://akventurecorp.github.io/grounded2027/#org"
+    "@id": "https://akventurecorp.github.io/#organization"
+   },
+   "isPartOf": {
+    "@id": "https://akventurecorp.github.io/#website"
    }
   },
   {
@@ -361,9 +389,30 @@ footer .mono{color:rgba(36,16,26,.7)}
     "@type": "SpeakableSpecification",
     "cssSelector": [
      "#summary",
-     "#faq h3"
+     "#faq-list"
     ]
+   },
+   "breadcrumb": {
+    "@id": "https://akventurecorp.github.io/grounded2027/#breadcrumb"
    }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://akventurecorp.github.io/grounded2027/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Observatory",
+     "item": "https://akventurecorp.github.io/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Grounded 2027",
+     "item": "https://akventurecorp.github.io/grounded2027/"
+    }
+   ]
   },
   {
    "@type": "ImageObject",
@@ -391,7 +440,7 @@ footer .mono{color:rgba(36,16,26,.7)}
     "@id": "https://akventurecorp.github.io/grounded2027/#org"
    },
    "publisher": {
-    "@id": "https://akventurecorp.github.io/grounded2027/#org"
+    "@id": "https://akventurecorp.github.io/#organization"
    },
    "isPartOf": {
     "@id": "https://akventurecorp.github.io/grounded2027/#webpage"
@@ -716,7 +765,7 @@ footer .mono{color:rgba(36,16,26,.7)}
         <p class="eyebrow mono reveal">06 · Questions</p>
         <h2 class="h2 reveal d1" id="faq-title">Questions, <em>answered.</em></h2>
       </div>
-      <ol class="faq-list">
+      <ol class="faq-list" id="faq-list">
         <li class="faq-item reveal"><h3>What is Grounded 2027?</h3><p>Grounded 2027 is a collective new year's resolution for 2027. It starts from one belief: this is the year human beings learn to live and share the planet with another high-functioning intelligence. Its answer is to stay in touch with reality, and each other, and to face whatever comes together.</p></li>
         <li class="faq-item reveal"><h3>Why is 2027 the year we share the planet with another intelligence?</h3><p>It is a belief, not a forecast. Machine intelligence is moving from a tool we occasionally open to a presence we live alongside: at work, at home and in conversation. No one can predict exactly how AI will change our lives, but the world is already changing beyond recognition, and Grounded 2027 treats 2027 as the year that shift becomes everyday.</p></li>
         <li class="faq-item reveal"><h3>What does “staying grounded” mean in the age of AI?</h3><p>Staying grounded means keeping your footing while everything moves. Grounded 2027 puts it in five resolutions: stay in touch with reality, stay in touch with each other, create together, stay curious, and stay normal. In practice: check the source, call rather than scroll, show your work to a human, and keep your everyday rituals.</p></li>
@@ -736,6 +785,14 @@ footer .mono{color:rgba(36,16,26,.7)}
     <h2 class="cheers reveal d1" id="cheers">Here's to a <em>grounded</em> (and normal) 2027!</h2>
     <button class="glass reveal d2" id="glass" type="button"><span aria-hidden="true">🥂</span> Raise a glass</button>
     <p class="cheer-count" id="cheer-count" aria-live="polite"></p>
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="mono" id="more-title">More from the observatory</h2>
+      <ul>
+        <li><a href="https://akventurecorp.github.io/"><span>The observatory</span>An observatory for the near future</a></li>
+        <li><a href="https://akventurecorp.github.io/humanoids/"><span>AKV-03 · The Mechanical Constellation</span>Humanoids 2027</a></li>
+        <li><a href="https://akventurecorp.github.io/oscars/"><span>AKV-02 · The Contender Cluster</span>The 2027 Race: Oscars predictions</a></li>
+      </ul>
+    </nav>
     <div class="foot">
       <span>Stay in touch with reality, and each other.</span>
       <span><a href="https://oxfordfuturists.org/" target="_blank" rel="noopener">Oxford Futurists</a> · <a href="#top">Back to the beginning ↑</a></span>

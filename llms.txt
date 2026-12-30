@@ -23,7 +23,16 @@ I believe 2027 will be the year that human beings are going to have to learn to 
 - [Five resolutions](https://akventurecorp.github.io/grounded2027/#resolutions)
 - [Add your light (the collective resolution)](https://akventurecorp.github.io/grounded2027/#constellation): pledges are stored only in the visitor's browser.
 - [FAQ](https://akventurecorp.github.io/grounded2027/#faq)
+- [Full text for LLMs](https://akventurecorp.github.io/grounded2027/llms-full.txt): the whole page as plain text
 
 ## Related
 
 - [Oxford Futurists](https://oxfordfuturists.org/): an art practice and philosophical inquiry into collective creativity between a human artist and a machine intelligence. Grounded 2027 is inspired by it and links to it, but is a separate site.
+
+## More from the observatory
+
+Grounded 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
+
+- [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
+- [Humanoids 2027](https://akventurecorp.github.io/humanoids/): a cited field guide to 17 real humanoid robots and a labelled speculative look at their future
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards

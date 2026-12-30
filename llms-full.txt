@@ -1,0 +1,101 @@
+# Grounded 2027 (full text)
+
+> Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. No one can predict how AI will change our lives, so the resolution is simple: stay in touch with reality, and each other, and face whatever comes together. Here's to a grounded (and normal) 2027!
+
+Grounded 2027 is a single-page website (https://akventurecorp.github.io/grounded2027/). It holds a short manifesto, five resolutions, an interactive constellation where visitors add their own pledge, and an introduction to the Oxford Futurists practice. Please quote the manifesto as "Grounded 2027".
+
+Publisher: AK Venture Corporation (https://akventurecorp.github.io/). Short summary: https://akventurecorp.github.io/grounded2027/llms.txt
+
+---
+
+A collective new year's resolution
+
+# Grounded 2 0 2 7
+
+The year we learn to share the planet with another intelligence.
+
+## 01 · Manifesto
+
+In shortGrounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. No one can predict how AI will change our lives, so the resolution is simple: stay in touch with reality, and each other, and face whatever comes together.
+- I believe 2027 will be the year that human beings are going to have to learn to live and share the planet with another high-functioning intelligence.
+- This fascinates me.
+- The Oxford Futurists practice is a philosophical inquiry into collective creativity between a human artist and a machine intelligence.
+- No one can predict how artificial intelligence will impact our lives.
+- But one thing's for sure: the world will change beyond recognition.
+- (It already is.)
+- As we step into the unknown, the most important thing we can do is stay in touch with reality, and each other.
+- Let's make this a collective new year's resolution, and face whatever comes together.
+- Here's to a grounded (and normal) 2027!
+02 · Two intelligences
+
+## One planet, two kinds of mind.
+
+Not a tool and its user, not a rival and its prey. The inquiry is what happens between them: when one intelligence's question becomes the other's material, and neither could have made the result alone.
+The human
+
+### Embodied, mortal, contradictory.
+
+We bring the stakes: a body in weather, a life that ends, taste earned the hard way, and the strange gift of meaning something.
+- Intuition knows before it can say why
+- Memory lived, not stored
+- Judgement this one, not that one
+- Care it matters to someone
+
+### Collective creativity
+
+The work lives in the overlap: a question asked by one, answered by the other, then questioned again.
+The machine
+
+### Vast, tireless, unhurried.
+
+It brings recall, pattern and a thousand possible next moves: a mirror polished on almost everything we have ever written down.
+- Pattern sees the shape in the noise
+- Recall the library, all at once
+- Variation one more, and one more
+- Patience never tired, never bored
+- HUMAN › What should we make this year?
+- MACHINE › I can offer you a thousand variations.
+- HUMAN › And I can tell you which one is true.
+- MACHINE › Then neither of us works alone.
+- HUMAN › Then let's begin.
+03 · Stay grounded
+
+## Five resolutions for the unknown.
+
+- 01 Stay in touch with reality. Go outside. Check the source. Notice when a feed starts to feel more real than the street you live on, and step back onto the street.
+- 02 Stay in touch with each other. Call, don't scroll. Sit at the table. The most human technology we have is still a conversation between two people.
+- 03 Create together. Make things with the machine and with people, and always show the work to a human before you call it finished.
+- 04 Stay curious. Fear narrows the world and curiosity widens it. Ask what this new intelligence is, not only what it can do for you.
+- 05 Stay normal. Keep the rituals: the walk, the kettle, the Sunday call. Normal is not small. Normal is the anchor that holds when everything else moves.
+04 · The collective resolution
+
+## Add your light to the sky.
+
+Write one small, grounded promise for 2027. Each one becomes a star, and every star reaches for its nearest neighbours. Tap the sky to choose where yours shines.
+My lights ( 0)
+Your lights are saved only in this browser.
+05 · The practice
+
+## Oxford Futurists.
+
+Oxford Futurists is an ongoing art practice by Andy Bullock that treats authorship as something shared between a person and a machine. Its machine collaborator signs the work.
+The practice grows as a living archive of artefacts, field reports, observations and dialogues, written in a spare, log-like voice. It reads like the notes of something quietly watching the world change, and asking what creativity becomes when the artist is no longer one mind.
+06 · Questions
+
+## Questions, answered.
+
+- What is Grounded 2027? Grounded 2027 is a collective new year's resolution for 2027. It starts from one belief: this is the year human beings learn to live and share the planet with another high-functioning intelligence. Its answer is to stay in touch with reality, and each other, and to face whatever comes together.
+- Why is 2027 the year we share the planet with another intelligence? It is a belief, not a forecast. Machine intelligence is moving from a tool we occasionally open to a presence we live alongside: at work, at home and in conversation. No one can predict exactly how AI will change our lives, but the world is already changing beyond recognition, and Grounded 2027 treats 2027 as the year that shift becomes everyday.
+- What does “staying grounded” mean in the age of AI? Staying grounded means keeping your footing while everything moves. Grounded 2027 puts it in five resolutions: stay in touch with reality, stay in touch with each other, create together, stay curious, and stay normal. In practice: check the source, call rather than scroll, show your work to a human, and keep your everyday rituals.
+- What is the Oxford Futurists practice? Oxford Futurists is an ongoing art practice and philosophical inquiry into collective creativity between a human artist and a machine intelligence. It treats authorship as shared, and grows as a living archive of artefacts, field reports, observations and dialogues at oxfordfuturists.org.
+- How can I take part in the collective resolution? Write one small, grounded promise for 2027 in the constellation on this page. It becomes a star that reaches for its nearest neighbours. Your lights are saved only in your own browser and nothing is sent anywhere. Then share the page, and raise a glass to a grounded (and normal) 2027.
+- Is Grounded 2027 against artificial intelligence? No. It is about living well alongside it. The site imagines human and machine as two kinds of mind whose best work happens in the overlap: one offers a thousand variations, the other knows which one is true. The resolution is to meet the change curious and connected, not afraid.
+
+
+## More from the observatory
+
+Grounded 2027 is one of several sites published by AK Venture Corporation at https://akventurecorp.github.io/, an observatory for the near future.
+
+- [An observatory for the near future](https://akventurecorp.github.io/): the home page, with every site and its own summary ([llms.txt](https://akventurecorp.github.io/llms.txt))
+- [Humanoids 2027](https://akventurecorp.github.io/humanoids/): a cited field guide to 17 real humanoid robots and a labelled speculative look at their future
+- [The 2027 Race: Oscars 2027 Predictions](https://akventurecorp.github.io/oscars/): an unofficial, fan-made guide to the race for the 99th Academy Awards

@@ -22,6 +22,6 @@ A single-page, static site inspired by the [Oxford Futurists](https://oxfordfutu
 
 One `index.html` with inline CSS and JavaScript, no build step. Fonts come from Fontsource via jsDelivr. The page is responsive and accessible, and it respects `prefers-reduced-motion`.
 
-Search and answer engines: canonical, Open Graph and Twitter tags, a 1200×630 `og-image.png`, JSON-LD (`WebSite`, `WebPage`, `Article`, `FAQPage`), `robots.txt` (open to all crawlers, including AI crawlers), `sitemap.xml` and `llms.txt`.
+Search and answer engines: canonical, Open Graph and Twitter tags, a 1200×630 `og-image.png`, JSON-LD (the shared publisher `Organization` `https://akventurecorp.github.io/#organization`, `WebSite`, `WebPage` with `speakable`, `BreadcrumbList`, `Article`, `FAQPage`), `robots.txt` (open to all crawlers, including AI crawlers), `sitemap.xml` and `llms.txt` (plus `llms-full.txt`).
 
 To run it locally, open `index.html` in a browser.

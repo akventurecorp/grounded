@@ -15,10 +15,13 @@ A single-page, static site inspired by the [Oxford Futurists](https://oxfordfutu
 - **Two intelligences**: human and machine co-creation.
 - **Stay grounded**: five resolutions for 2027.
 - **The constellation**: add your own pledge as a light in the sky (stored only in your browser).
+- **Questions, answered**: a short FAQ (also published as FAQPage structured data).
 - **A toast at dawn**.
 
 ## Tech
 
 One `index.html` with inline CSS and JavaScript, no build step. Fonts come from Fontsource via jsDelivr. The page is responsive and accessible, and it respects `prefers-reduced-motion`.
+
+Search and answer engines: canonical, Open Graph and Twitter tags, a 1200×630 `og-image.png`, JSON-LD (`WebSite`, `WebPage`, `Article`, `FAQPage`), `robots.txt` (open to all crawlers, including AI crawlers), `sitemap.xml` and `llms.txt`.
 
 To run it locally, open `index.html` in a browser.

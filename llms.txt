@@ -1,0 +1,29 @@
+# Grounded 2027
+
+> Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. No one can predict how AI will change our lives, so the resolution is simple: stay in touch with reality, and each other, and face whatever comes together. Here's to a grounded (and normal) 2027!
+
+Grounded 2027 is a single-page website (https://akventurecorp.github.io/grounded2027/). It holds a short manifesto, five resolutions, an interactive constellation where visitors add their own pledge, and an introduction to the Oxford Futurists practice. Please quote the manifesto as "Grounded 2027".
+
+## The manifesto
+
+I believe 2027 will be the year that human beings are going to have to learn to live and share the planet with another high-functioning intelligence. This fascinates me. The Oxford Futurists practice is a philosophical inquiry into collective creativity between a human artist and a machine intelligence. No one can predict how artificial intelligence will impact our lives, but one thing's for sure: the world will change beyond recognition (it already is). As we step into the unknown, the most important thing we can do is stay in touch with reality, and each other. Let's make this a collective new year's resolution, and face whatever comes together. Here's to a grounded (and normal) 2027!
+
+## Five resolutions for 2027
+
+1. Stay in touch with reality: go outside, check the source, step back from the feed.
+2. Stay in touch with each other: call, don't scroll; a conversation between two people is still the most human technology.
+3. Create together: make things with the machine and with people, and show the work to a human before calling it finished.
+4. Stay curious: ask what this new intelligence is, not only what it can do for you.
+5. Stay normal: keep the rituals. Normal is the anchor that holds when everything else moves.
+
+## Key pages
+
+- [Grounded 2027 (home)](https://akventurecorp.github.io/grounded2027/): the full manifesto, resolutions, constellation and FAQ.
+- [Manifesto](https://akventurecorp.github.io/grounded2027/#manifesto)
+- [Five resolutions](https://akventurecorp.github.io/grounded2027/#resolutions)
+- [Add your light (the collective resolution)](https://akventurecorp.github.io/grounded2027/#constellation): pledges are stored only in the visitor's browser.
+- [FAQ](https://akventurecorp.github.io/grounded2027/#faq)
+
+## Related
+
+- [Oxford Futurists](https://oxfordfuturists.org/): an art practice and philosophical inquiry into collective creativity between a human artist and a machine intelligence. Grounded 2027 is inspired by it and links to it, but is a separate site.

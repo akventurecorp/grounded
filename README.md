@@ -2,7 +2,7 @@
 
 A collective new year's resolution for living alongside another intelligence.
 
-**Live site:** https://akventurecorp.github.io/grounded-2027/
+**Live site:** https://akventurecorp.github.io/grounded2027/
 
 > As we step into the unknown, the most important thing we can do is stay in touch with reality, and each other. Here's to a grounded (and normal) 2027!
 

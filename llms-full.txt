@@ -2,9 +2,9 @@
 
 > Grounded 2027 is a collective new year's resolution for the year human beings learn to share the planet with another high-functioning intelligence. No one can predict how AI will change our lives, so the resolution is simple: stay in touch with reality, and each other, and face whatever comes together. Here's to a grounded (and normal) 2027!
 
-Grounded 2027 is a single-page website (https://akventurecorp.github.io/grounded2027/). It holds a short manifesto, five resolutions, an interactive constellation where visitors add their own pledge, and an introduction to the Oxford Futurists practice. Please quote the manifesto as "Grounded 2027".
+Grounded 2027 is a single-page website (https://akventurecorp.github.io/grounded/). It holds a short manifesto, five resolutions, an interactive constellation where visitors add their own pledge, and an introduction to the Oxford Futurists practice. Please quote the manifesto as "Grounded 2027".
 
-Publisher: AK Venture Corporation (https://akventurecorp.github.io/). Short summary: https://akventurecorp.github.io/grounded2027/llms.txt
+Publisher: AK Venture Corporation (https://akventurecorp.github.io/). Short summary: https://akventurecorp.github.io/grounded/llms.txt
 
 ---
 

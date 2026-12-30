@@ -2,7 +2,9 @@
 
 A collective new year's resolution for living alongside another intelligence.
 
-**Live site:** https://akventurecorp.github.io/grounded2027/
+**Live site:** https://akventurecorp.github.io/grounded/
+
+The site used to live at `/grounded2027/`. That old address is kept working by the small [grounded2027](https://github.com/akventurecorp/grounded2027) repo, which only redirects here. Page titles keep the year ("Grounded 2027"); URLs leave it out.
 
 > As we step into the unknown, the most important thing we can do is stay in touch with reality, and each other. Here's to a grounded (and normal) 2027!
 
